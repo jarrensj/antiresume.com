@@ -236,6 +236,27 @@ export default function Home() {
                 </div>
               </div>
             </article>
+            <article className="vbg-custom-row" aria-labelledby="research-title">
+              <div className="vbg-custom-group">
+                <h3 id="research-title" className="vbg-heading-24">
+                  Undergraduate research
+                </h3>
+                <p>NOIR Research Group · COVEN Lab</p>
+              </div>
+              <div className="vbg-custom-group">
+                <p>
+                  As an undergraduate, Jarren worked in two research labs. In
+                  the NOIR Research Group, a bioengineering lab, he assisted PhD
+                  researchers in developing C++ management software for optical
+                  coherence tomography. He also cut the time for phase
+                  unwrapping through GPU and CPU optimization in MATLAB.
+                </p>
+                <p>
+                  In the COVEN Lab, he implemented algorithms from a thesis
+                  paper on Pioneer 3-AT mobile robots in C++.
+                </p>
+              </div>
+            </article>
             {/* TODO: FoodNest and hackathon row hidden for now; restore when the copy is settled.
             <article className="vbg-custom-row" aria-labelledby="foodnest-title">
               <div className="vbg-custom-group">
