@@ -124,6 +124,13 @@ export default function Home() {
                   >
                     Live product
                   </a>
+                  <a
+                    href="https://msgbubbles.com/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    msgbubbles.com
+                  </a>
                 </div>
               </div>
             </article>
