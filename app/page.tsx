@@ -365,9 +365,8 @@ export default function Home() {
             </h2>
             <p>
               Jarren actively participates in the markets, where tastes and
-              trends get tested with real money. He is Chubbicorns’
-              go-to person for all things engineering, and for growth,
-              including their growth on GIPHY and Twitter.
+              trends get tested with real money. He also loves to win: he
+              has won 10+ hackathons, including ones from before the LLM era.
             </p>
           </div>
           <div className="vbg-custom-growth-evidence">
