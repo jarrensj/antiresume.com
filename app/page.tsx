@@ -256,10 +256,11 @@ export default function Home() {
                   paper on Pioneer 3-AT mobile robots in C++.
                 </p>
                 <p>
-                  Jarren also held leadership positions in the Biomedical
-                  Engineering Society (BMES) for a few years, including
-                  Webmaster for Leadership Council, the governing board for his
-                  university’s engineering college.
+                  In the Biomedical Engineering Society (BMES), Jarren won
+                  Freshman Member of the Year and went on to hold leadership
+                  positions for a few years, including Webmaster for Leadership
+                  Council, the governing board for his university’s engineering
+                  college.
                 </p>
               </div>
             </article>
