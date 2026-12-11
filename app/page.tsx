@@ -428,6 +428,7 @@ export default function Home() {
                 sanjose.jarren@gmail.com
               </a>
             </p>
+            <p>Or ask your AI agent about jarrensj.com.</p>
           </div>
           <ul className="vbg-custom-questions">
             <li>
