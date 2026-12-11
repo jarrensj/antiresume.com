@@ -88,7 +88,7 @@ export default function Home() {
                 </p>
                 <div className="vbg-custom-source-line">
                   <a
-                    href="https://jarrensj.com/career"
+                    href="https://www.linkedin.com/in/jarrensanjose/details/experience/"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -311,7 +311,7 @@ export default function Home() {
                 </p>
                 <div className="vbg-custom-source-line">
                   <a
-                    href="https://jarrensj.com/career"
+                    href="https://www.linkedin.com/in/jarrensanjose/details/experience/"
                     target="_blank"
                     rel="noreferrer"
                   >
