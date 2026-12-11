@@ -1,4 +1,3 @@
-import { CopyPrompt } from "./copy-prompt";
 import { PathSwitcher } from "./path-switcher";
 
 // Shown at the top and bottom of the page for visitors to paste into their AI agent.
@@ -63,7 +62,9 @@ export default function Home() {
           </div>
           <div className="vbg-custom-ask">
             <p>Ask your AI agent:</p>
-            <CopyPrompt text={agentPrompt} />
+            <pre className="vbg-custom-prompt">
+              <code>{agentPrompt}</code>
+            </pre>
           </div>
         </section>
 
@@ -446,7 +447,9 @@ export default function Home() {
             </p>
             <div className="vbg-custom-ask">
               <p>Or ask your AI agent:</p>
-              <CopyPrompt text={agentPrompt} />
+              <pre className="vbg-custom-prompt">
+                <code>{agentPrompt}</code>
+              </pre>
             </div>
           </div>
           <ul className="vbg-custom-questions">

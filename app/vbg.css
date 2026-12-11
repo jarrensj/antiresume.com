@@ -3406,12 +3406,10 @@
 .vbg-custom-group > :where(h1,h2,h3,p,ul,dl,details) { margin: 0; }
 .vbg-custom-context { display: grid; gap: var(--vbg-space-6); min-width: 0; padding-bottom: var(--vbg-space-2); }
 .vbg-custom-context > p { margin: 0; }
-/* "Ask your AI agent" lead-in plus a prompt box (app/copy-prompt.tsx) sized to its text instead of the column, wrapping rather than scrolling if the column is narrower. Double-clicking copies it, so the cursor says so; "Copied" shows beside it. */
+/* "Ask your AI agent" lead-in plus a prompt box sized to its text (justify-self: start) instead of the column, wrapping rather than scrolling if the column is narrower. */
 .vbg-custom-ask { display: grid; gap: var(--vbg-space-2); min-width: 0; }
 .vbg-custom-ask > p { margin: 0; }
-.vbg-custom-prompt-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--vbg-space-2) var(--vbg-space-3); min-width: 0; }
-.vbg-custom-prompt { min-width: 0; max-width: 100%; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; cursor: copy; }
-.vbg-custom-prompt-status { color: var(--vbg-text-secondary); }
+.vbg-custom-prompt { justify-self: start; max-width: 100%; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 /* In the opening, the prompt sits in the left column under the name. The right column stretches the full height, intro at the top and profile links at the bottom, so the links line up with the bottom of the prompt box. The prompt's padding matches the context's bottom padding plus the links' own padding. */
 .vbg-custom-opening:has(> .vbg-custom-ask) > .vbg-custom-context { grid-column: 2; grid-row: 1 / span 2; align-self: stretch; align-content: space-between; }
 .vbg-custom-opening > .vbg-custom-ask { grid-column: 1; grid-row: 2; align-self: end; padding-bottom: var(--vbg-space-4); }
