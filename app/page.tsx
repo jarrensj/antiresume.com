@@ -228,6 +228,7 @@ export default function Home() {
                   DiagnosisAI’s
                   core AI. During COVID he built ineedanote to help people get
                   free physician notes, and it completed 1,000+ evaluations.
+                  DiagnosisAI also won a 2019 CES Innovation Award.
                 </p>
                 <div className="vbg-custom-source-line">
                   <a
