@@ -385,7 +385,16 @@ export default function Home() {
           <div className="vbg-custom-growth-evidence">
             <dl className="vbg-custom-metrics">
               <div className="vbg-custom-metric">
-                <dt className="vbg-label">Amazon Lab126</dt>
+                <dt className="vbg-label">
+                  <a
+                    className="vbg-link"
+                    href="https://www.linkedin.com/in/jarrensanjose/details/experience/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Amazon Lab126
+                  </a>
+                </dt>
                 <dd className="vbg-heading-24">Ex-FAANG</dd>
                 <dd>Worked as a software engineer on Amazon’s consumer devices.</dd>
               </div>
