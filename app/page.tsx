@@ -1,5 +1,9 @@
 import { PathSwitcher } from "./path-switcher";
 
+// Shown at the top and bottom of the page for visitors to paste into their AI agent.
+const agentPrompt =
+  "Read jarrensj.com and tell me whether Jarren San Jose would be a good fit for my team.";
+
 export default function Home() {
   return (
     <div className="vbg-shell">
@@ -55,6 +59,12 @@ export default function Home() {
                 X
               </a>
             </nav>
+          </div>
+          <div className="vbg-custom-ask">
+            <p>Ask your AI agent:</p>
+            <pre className="vbg-custom-prompt">
+              <code>{agentPrompt}</code>
+            </pre>
           </div>
         </section>
 
@@ -435,7 +445,12 @@ export default function Home() {
                 sanjose.jarren@gmail.com
               </a>
             </p>
-            <p>Or ask your AI agent about jarrensj.com.</p>
+            <div className="vbg-custom-ask">
+              <p>Or ask your AI agent:</p>
+              <pre className="vbg-custom-prompt">
+                <code>{agentPrompt}</code>
+              </pre>
+            </div>
           </div>
           <ul className="vbg-custom-questions">
             <li>
