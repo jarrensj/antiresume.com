@@ -254,6 +254,13 @@ export default function Home() {
                   Undergraduate research
                 </h3>
                 <p>NOIR Research Group · COVEN Lab</p>
+                <p>
+                  Watching Spider-Man steered Jarren from computer science to
+                  bioengineering, his original major. He later switched to
+                  computer engineering, figuring CS plus EE in one degree was
+                  the better value: two-in-one. He realized programming was how
+                  he could contribute most to research.
+                </p>
               </div>
               <div className="vbg-custom-group">
                 <p>
