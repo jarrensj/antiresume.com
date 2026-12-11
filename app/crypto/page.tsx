@@ -90,6 +90,13 @@ export default function Crypto() {
                   >
                     Chubbicorns on X
                   </a>
+                  <a
+                    href="https://giphy.com/chubbicorns"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Chubbicorns on GIPHY
+                  </a>
                 </div>
               </div>
             </article>
