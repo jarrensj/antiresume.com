@@ -245,6 +245,12 @@ export default function Home() {
               </div>
               <div className="vbg-custom-group">
                 <p>
+                  Watching Spider-Man first made Jarren switch his major from
+                  computer science to bioengineering. He later came back to
+                  computing as a computer engineering major, figuring a degree
+                  that covered both CS and EE was the better value: two in one.
+                </p>
+                <p>
                   As an undergraduate, Jarren worked in two research labs. In
                   the NOIR Research Group, a bioengineering lab, he assisted PhD
                   researchers in developing C++ management software for optical
