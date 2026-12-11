@@ -3406,6 +3406,13 @@
 .vbg-custom-group > :where(h1,h2,h3,p,ul,dl,details) { margin: 0; }
 .vbg-custom-context { display: grid; gap: var(--vbg-space-6); min-width: 0; padding-bottom: var(--vbg-space-2); }
 .vbg-custom-context > p { margin: 0; }
+/* "Ask your AI agent" lead-in plus a prompt box sized to its text (justify-self: start) instead of the column, wrapping rather than scrolling if the column is narrower. */
+.vbg-custom-ask { display: grid; gap: var(--vbg-space-2); min-width: 0; }
+.vbg-custom-ask > p { margin: 0; }
+.vbg-custom-prompt { justify-self: start; max-width: 100%; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+/* In the opening, the prompt sits in the left column under the name. The right column stretches the full height, intro at the top and profile links at the bottom, so the links line up with the bottom of the prompt box. The prompt's padding matches the context's bottom padding plus the links' own padding. */
+.vbg-custom-opening:has(> .vbg-custom-ask) > .vbg-custom-context { grid-column: 2; grid-row: 1 / span 2; align-self: stretch; align-content: space-between; }
+.vbg-custom-opening > .vbg-custom-ask { grid-column: 1; grid-row: 2; align-self: end; padding-bottom: var(--vbg-space-4); }
 .vbg-custom-links { display: flex; flex-wrap: wrap; gap: var(--vbg-space-3) var(--vbg-space-6); align-items: baseline; }
 .vbg-custom-links a, .vbg-custom-evidence a { text-underline-offset: .2em; text-decoration-thickness: 1px; }
 .vbg-custom-links a { padding-block: var(--vbg-space-2); }
@@ -3439,6 +3446,8 @@
 @media (max-width: 850px) {
   .vbg-custom-opening { grid-template-columns: 1fr; gap: var(--vbg-space-6); }
   .vbg-custom-context { max-width: 60ch; padding-bottom: 0; }
+  /* One column: back to source order, so the prompt follows the intro and profile links. */
+  .vbg-custom-opening:has(> .vbg-custom-ask) > :is(.vbg-custom-context, .vbg-custom-ask) { grid-column: auto; grid-row: auto; padding-bottom: 0; }
   .vbg-custom-row, .vbg-custom-growth, .vbg-custom-screen { grid-template-columns: 3fr 5fr; gap: var(--vbg-space-6); }
   .vbg-custom-metrics { grid-template-columns: 1fr; gap: var(--vbg-space-6); }
 }
