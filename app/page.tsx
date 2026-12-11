@@ -25,7 +25,8 @@ export default function Home() {
             <p className="vbg-lede">
               Jarren San Jose builds complete web products and grows audiences.
               His work spans AI prototyping at Reforge, creator monetization at
-              WannaText, and interactive media at Shibuya.
+              WannaText, interactive media at Shibuya, and medical AI as Chief
+              Engineer at DiagnosisAI.
             </p>
             <nav className="vbg-custom-links" aria-label="Jarren’s profiles">
               <a
