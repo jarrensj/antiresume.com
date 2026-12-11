@@ -357,7 +357,7 @@ export default function Home() {
                 <dt className="vbg-label">
                   <a
                     className="vbg-link"
-                    href="https://x.com/chubbicornstm"
+                    href="https://giphy.com/chubbicorns"
                     target="_blank"
                     rel="noreferrer"
                   >
