@@ -1,8 +1,7 @@
 import { PathSwitcher } from "./path-switcher";
 
 // Shown at the top and bottom of the page for visitors to paste into their AI agent.
-const agentPrompt =
-  "Read jarrensj.com and tell me whether Jarren San Jose would be a good fit for my team.";
+const agentPrompt = "Tell me about jarrensj.com";
 
 export default function Home() {
   return (
