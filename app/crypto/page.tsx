@@ -279,7 +279,8 @@ export default function Crypto() {
                 <p>
                   Jarren was Shibuya’s smart contract engineer and led the
                   team, including two engineers, to Shibuya’s April 2025 MVP
-                  launch.
+                  launch. He wrote the smart contract that films on Shibuya use
+                  to raise funds for their production.
                 </p>
                 <p>
                   He is also credited as a developer on White Rabbit, a 2025

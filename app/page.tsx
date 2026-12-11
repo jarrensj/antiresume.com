@@ -111,10 +111,10 @@ export default function Home() {
                 </p>
                 <p>
                   When third-party iMessage vendors couldn’t deliver reliably,
-                  Jarren went past frontend and product work and built
+                  Jarren went past the frontend and product work and built
                   WannaText’s own iMessage infrastructure on a fleet of Mac
                   minis. Shipping a great experience meant owning the whole
-                  path, so he did.
+                  path, so he did. Other companies now run on it too.
                 </p>
                 <div className="vbg-custom-source-line">
                   <a
@@ -123,6 +123,13 @@ export default function Home() {
                     rel="noreferrer"
                   >
                     Live product
+                  </a>
+                  <a
+                    href="https://msgbubbles.com/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    msgbubbles
                   </a>
                 </div>
               </div>
@@ -179,9 +186,11 @@ export default function Home() {
               <div className="vbg-custom-group">
                 <p>
                   Jarren is credited as a developer on White Rabbit, a 2025
-                  Webby nominee for Best Community Engagement. The Shibuya
-                  project also won a 2025 Emmy for innovation in emerging media
-                  programming.
+                  Webby nominee for Best Community Engagement. He built the
+                  frontend experience for the website game that leads into the
+                  film’s final chapters and promotes community engagement. The
+                  Shibuya project also won a 2025 Emmy for innovation in
+                  emerging media programming.
                 </p>
                 <div className="vbg-custom-source-line">
                   <a
@@ -260,6 +269,13 @@ export default function Home() {
                 <p>
                   In the COVEN Lab, he implemented algorithms from a thesis
                   paper on Pioneer 3-AT mobile robots in C++.
+                </p>
+                <p>
+                  In the Biomedical Engineering Society (BMES), Jarren won
+                  Freshman Member of the Year and went on to hold leadership
+                  positions for a few years, including Webmaster for Leadership
+                  Council, the governing board for his university’s engineering
+                  college.
                 </p>
               </div>
             </article>
