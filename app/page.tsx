@@ -129,7 +129,7 @@ export default function Home() {
                     target="_blank"
                     rel="noreferrer"
                   >
-                    msgbubbles.com
+                    msgbubbles
                   </a>
                 </div>
               </div>
