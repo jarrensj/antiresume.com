@@ -251,14 +251,14 @@ export default function Home() {
                   Undergraduate research
                 </h3>
                 <p>NOIR Research Group · COVEN Lab</p>
+                <p className="vbg-custom-aside">
+                  Watching Spider-Man steered Jarren from computer science to
+                  bioengineering, his original major. He later switched to
+                  computer engineering, figuring CS plus EE in one degree was
+                  the better value: two-in-one.
+                </p>
               </div>
               <div className="vbg-custom-group">
-                <p>
-                  Watching Spider-Man first made Jarren switch his major from
-                  computer science to bioengineering. He later came back to
-                  computing as a computer engineering major, figuring a degree
-                  that covered both CS and EE was the better value: two-in-one.
-                </p>
                 <p>
                   As an undergraduate, Jarren worked in two research labs. In
                   the NOIR Research Group, a bioengineering lab, he assisted PhD

@@ -3416,6 +3416,8 @@
 .vbg-custom-row { display: grid; grid-template-columns: 4fr 8fr; gap: var(--vbg-space-10); align-items: baseline; padding-block: var(--vbg-space-6); border-top: 1px solid var(--vbg-border-subtle); }
 .vbg-custom-row > * { min-width: 0; }
 .vbg-custom-source-line { display: flex; flex-wrap: wrap; gap: var(--vbg-space-2) var(--vbg-space-5); }
+/* A fun-fact aside under a row's subtitle: body size so it stays readable on phones, secondary color so it reads as an aside. */
+.vbg-custom-aside { color: var(--vbg-text-secondary); }
 .vbg-custom-growth { display: grid; grid-template-columns: 4fr 8fr; gap: var(--vbg-space-10); }
 .vbg-custom-growth-evidence { display: grid; gap: var(--vbg-space-6); }
 .vbg-custom-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--vbg-space-8); margin: 0; }
