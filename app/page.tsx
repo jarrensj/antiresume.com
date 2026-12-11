@@ -222,10 +222,13 @@ export default function Home() {
                   Jarren was the founding engineer at DiagnosisAI, a medical AI
                   startup backed by IBM, NVIDIA, and the Boomtown Accelerator,
                   where his official title was Chief Engineer.
-                  He built a revenue-generating Alexa skill with 100k monthly
-                  users, and the data it produced helped improve DiagnosisAI’s
+                  He and the CTO developed the company’s AI, web applications,
+                  and services, plus a popular, revenue-generating Alexa skill
+                  with 100k monthly users. The data it produced helped improve
+                  DiagnosisAI’s
                   core AI. During COVID he built ineedanote to help people get
                   free physician notes, and it completed 1,000+ evaluations.
+                  DiagnosisAI also won a 2019 CES Innovation Award.
                 </p>
                 <div className="vbg-custom-source-line">
                   <a
