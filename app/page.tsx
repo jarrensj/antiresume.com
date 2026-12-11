@@ -186,9 +186,11 @@ export default function Home() {
               <div className="vbg-custom-group">
                 <p>
                   Jarren is credited as a developer on White Rabbit, a 2025
-                  Webby nominee for Best Community Engagement. The Shibuya
-                  project also won a 2025 Emmy for innovation in emerging media
-                  programming.
+                  Webby nominee for Best Community Engagement. He built the
+                  frontend experience for the website game that leads into the
+                  film’s final chapters and promotes community engagement. The
+                  Shibuya project also won a 2025 Emmy for innovation in
+                  emerging media programming.
                 </p>
                 <div className="vbg-custom-source-line">
                   <a
