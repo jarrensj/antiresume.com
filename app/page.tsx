@@ -114,9 +114,7 @@ export default function Home() {
                   Jarren went past the frontend and product work and built
                   WannaText’s own iMessage infrastructure on a fleet of Mac
                   minis. Shipping a great experience meant owning the whole
-                  path, so he did. The result is more tailored and better
-                  supported than what the vendors offered, and other companies
-                  now use it too.
+                  path, so he did. Other companies now run on it too.
                 </p>
                 <div className="vbg-custom-source-line">
                   <a
