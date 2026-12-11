@@ -255,6 +255,12 @@ export default function Home() {
                   In the COVEN Lab, he implemented algorithms from a thesis
                   paper on Pioneer 3-AT mobile robots in C++.
                 </p>
+                <p>
+                  Jarren also held leadership positions in the Biomedical
+                  Engineering Society (BMES) for a few years, including
+                  Webmaster for Leadership Council, the governing board for his
+                  university’s engineering college.
+                </p>
               </div>
             </article>
             {/* TODO: FoodNest and hackathon row hidden for now; restore when the copy is settled.
