@@ -30,6 +30,12 @@ export default function Trading() {
               seller in Animal Crossing, who first got him hooked and into day
               trading options.
             </p>
+            <p>
+              After leaving FAANG, he traded full-time for five years. He was
+              trading so well that he passed on AI companies he should have
+              joined. Now he knows what makes him happy: always being an
+              engineer, and always trading. Playing his video game.
+            </p>
           </div>
           <div className="vbg-custom-context">
             <p className="vbg-lede">
