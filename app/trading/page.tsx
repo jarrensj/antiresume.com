@@ -41,7 +41,8 @@ export default function Trading() {
             <p className="vbg-lede">
               Jarren trades as kwaji, his childhood nickname, and he isn’t
               siloed to one market. He has ranked at the top of
-              OpenSea, FOMO, and Vector. He has{" "}
+              OpenSea, FOMO, and Vector, and he has a platinum badge on
+              Kalshi, which only a small group of top traders get. He has{" "}
               <a
                 className="vbg-link"
                 href="https://x.com/jarrensj/status/1680975746834251778"
